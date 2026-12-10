@@ -1,8 +1,8 @@
 
 # Praktikum CLI ISRWP1107 
-Nama:Yuda Pratama Putra 
-NIM:2607010
-Kelas:Sistem Informasi-A 
+Nama: Yuda Pratama Putra 
+NIM: 2607010
+Kelas: Sistem Informasi-A 
 ## Tujuan 
 Menggunakan CLI untuk operasi berkas dan navigasi. 
 ## Struktur Folder 
